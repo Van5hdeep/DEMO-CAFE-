@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Velvet Grind — An upscale specialty coffee sanctuary in Lavelle Road, Bangalore. Crafting slow-bar manual brews and laminated cloud pastries in a warm minimalist botanical escape.">
+  <title>The Velvet Grind | Specialty Coffee Sanctuary</title>
+  
+  <!-- Linking to external premium stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+     1. FIXED BLURRED HEADER WITH GLASSMORPHISM
+     ========================================================================== -->
+  <header class="header" id="main-header">
+    <div class="container nav-wrapper">
+      <!-- Left brand area - Clickable brand logo wrapping back to Home (#home) -->
+      <a href="#home" class="brand-area" aria-label="The Velvet Grind Home">
+        <span class="logo-text">The Velvet Grind</span>
+      </a>
+
+      <!-- Right desktop navigation -->
+      <nav class="nav-links">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Hamburger Menu toggle -->
+      <button class="menu-toggle" id="hamburger-btn" aria-label="Toggle Navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown panel -->
+    <div class="mobile-dropdown" id="mobile-dropdown-menu">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#about" class="mobile-nav-link">About</a>
+      <a href="#menu" class="mobile-nav-link">Menu</a>
+      <a href="#reviews" class="mobile-nav-link">Reviews</a>
+      <a href="#contact" class="mobile-nav-link">Contact</a>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+     2. HERO SECTION WITH HTML5 CANVAS INTERACTION (No Stickers on Coffee Image)
+     ========================================================================== -->
+  <section class="hero-section" id="home">
+    <!-- Animated dust/steam particles canvas -->
+    <canvas id="aroma-canvas"></canvas>
+
+    <div class="hero-content">
+      <h1 class="hero-title">A sanctuary for the <br><em>discerning</em> coffee purist.</h1>
+      <p class="hero-desc">
+        An exquisite manual slow-bar experience on Lavelle Road, Bangalore. Join us for custom-profile roasts, high-elevation direct-trade beans, and an architectural sanctuary designed to slow time.
+      </p>
+      <a href="#lead-capture" class="btn-luxury">
+        <span>Book Seat</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     3. INTERACTIVE LEAD CAPTURE COMPONENT (RESERVE SEATING PIVOT WITH EMOJI)
+     ========================================================================== -->
+  <div class="lead-capture-wrapper" id="lead-capture">
+    <!-- 50% Opacity Cafe Related Emoji Background Sticker -->
+    <div class="cafe-emoji emoji-lead-left">🥪</div>
+
+    <div class="container">
+      <div class="lead-card">
+        <div class="lead-grid">
+          <!-- Left grid column -->
+          <div class="lead-left">
+            <h2>Secure your seat.</h2>
+            <p>
+              Reserve a custom-profile cupping session, a quiet architectural reading nook, or a manual espresso masterclass with our master brewers.
+            </p>
+          </div>
+          <!-- Right grid column with flex form -->
+          <div class="lead-right">
+            <form class="lead-form" id="subscription-form">
+              <div class="input-group">
+                <input 
+                  type="email" 
+                  class="input-field" 
+                  placeholder="Enter your email for priority seating" 
+                  required 
+                  aria-label="Email Address for Seating Reservation"
+                  id="user-email"
+                >
+              </div>
+              <button type="submit" class="btn-submit">
+                Book Seat
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+     THE BRAND ESSENCE / ABOUT US SECTION WITH EMOJIS
+     ========================================================================== -->
+  <section class="about-section section-padding" id="about">
+    <!-- 50% Opacity Cafe Related Emoji Background Stickers -->
+    <div class="cafe-emoji emoji-about-left">🌿</div>
+    <div class="cafe-emoji emoji-about-right">🥐</div>
+
+    <div class="container about-grid">
+      <!-- Image component -->
+      <div class="about-image-wrapper">
+        <img 
+          src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1200&auto=format&fit=crop" 
+          alt="Artisanal pour over extraction at The Velvet Grind" 
+          class="about-img"
+        >
+      </div>
+      <!-- Core story component -->
+      <div class="about-content">
+        <span class="section-tag">Our Philosophy</span>
+        <h2 class="section-title">Cultivating patience. Extracting excellence.</h2>
+        <p class="about-desc-primary">
+          We believe roasting coffee is an art, but brewing is a rigorous science. The Velvet Grind is a minimalist temple honoring every step from seed to cup.
+        </p>
+        <p class="about-desc-secondary">
+          Tucked away in the serene, tree-lined pockets of Lavelle Road, our doors are open to specialty enthusiasts. Visit our manual slow bar featuring custom-built Synesso extractors, custom water mineralizing columns, and direct-trade beans curated from the finest estates.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     4. THE BLUEPRINT MENU SECTION (No 'Blueprint Menu' title, just 'Try our most ordered')
+     ========================================================================== -->
+  <section class="menu-section section-padding" id="menu">
+    <!-- 50% Opacity Cafe Related Emoji Background Stickers -->
+    <div class="cafe-emoji emoji-menu-top-left">☕</div>
+    <div class="cafe-emoji emoji-menu-mid-right">🍰</div>
+    <div class="cafe-emoji emoji-menu-bottom-left">🥞</div>
+
+    <div class="container">
+      <div class="menu-header">
+        <h2>Try our most ordered</h2>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Item 1 -->
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3 class="menu-item-name">Cold Brew Tonic</h3>
+            <span class="menu-item-dots"></span>
+            <span class="menu-item-price">₹280</span>
+          </div>
+          <p class="menu-item-desc">
+            24-hour single-origin extraction steep over tonic water, accented with a fresh twist of expressed citrus oil.
+          </p>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3 class="menu-item-name">Velvet Cortado</h3>
+            <span class="menu-item-dots"></span>
+            <span class="menu-item-price">₹220</span>
+          </div>
+          <p class="menu-item-desc">
+            Equal ratios of double ristretto and silky, micro-foamed organic plant milk.
+          </p>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3 class="menu-item-name">Artisan Almond Croissant</h3>
+            <span class="menu-item-dots"></span>
+            <span class="menu-item-price">₹310</span>
+          </div>
+          <p class="menu-item-desc">
+            House-laminated cloud pastry filled with rich, traditional frangipane cream.
+          </p>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="menu-item">
+          <div class="menu-item-header">
+            <h3 class="menu-item-name">Sourdough Avocado Tartine</h3>
+            <span class="menu-item-dots"></span>
+            <span class="menu-item-price">₹340</span>
+          </div>
+          <p class="menu-item-desc">
+            Local wild-ferment toasted sourdough base loaded with heirloom vine tomatoes and cold-pressed olive oil.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     5. EARLY SENTIMENT (REVIEWS SECTION WITH EMOJIS)
+     ========================================================================== -->
+  <section class="reviews-section section-padding" id="reviews">
+    <!-- 50% Opacity Cafe Related Emoji Background Stickers -->
+    <div class="cafe-emoji emoji-reviews-top-right">🥑</div>
+    <div class="cafe-emoji emoji-reviews-bottom-left">🍪</div>
+
+    <div class="container">
+      <div class="menu-header">
+        <span class="section-tag">Guest Opinions</span>
+        <h2>Early Sentiment</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <div class="rating-stars">★★★★★</div>
+          <p class="review-quote">
+            "The slow-bar concept is exactly what Bangalore’s specialty coffee landscape needed. The attention to extraction science is unparalleled."
+          </p>
+          <div class="review-author">— Aarav K., Specialty Coffee Guild</div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <div class="rating-stars">★★★★★</div>
+          <p class="review-quote">
+            "An architectural marvel paired with an extraordinary sensory journey. The velvet cortado is a masterclass in milk texture and espresso profiling."
+          </p>
+          <div class="review-author">— Meera S., Creative Director</div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <div class="rating-stars">★★★★★</div>
+          <p class="review-quote">
+            "From beans sourced directly from Chikmagalur’s finest estates to the immaculate modern minimalism of the space. A true purist's sanctuary."
+          </p>
+          <div class="review-author">— Rohan M., Culinary Critic</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+     6. CONTACT & LOCATION FOOTER WITH GRACEFUL GREYSCALE MAP
+     ========================================================================== -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Left Side: Branding and Info blocks -->
+        <div class="footer-left">
+          <div class="footer-brand">
+            <span class="footer-logo">The Velvet Grind</span>
+            <p class="footer-tagline">
+              Redefining Bangalore's coffee paradigm on Lavelle Road.
+            </p>
+          </div>
+
+          <div class="footer-info-blocks">
+            <div class="info-block">
+              <span class="info-label">Location</span>
+              <span class="info-value">Lavelle Road, Bangalore, Karnataka</span>
+            </div>
+
+            <div class="info-block">
+              <span class="info-label">Contact</span>
+              <span class="info-value">
+                Phone: <a href="tel:+919876543210">+91 XXXXXXXXXX</a> | 
+                Email: <a href="mailto:hello@placeholderwebsite.com">hello@placeholderwebsite.com</a>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Dark styled responsive Google Maps iframe -->
+        <div class="footer-right">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.978643888365!2d77.59600647576579!3d12.973219414840508!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae16790938ff5b%3A0xc0cf4b64e0dd04ff!2sLavelle%20Road%2C%20Bengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1716890000000!5m2!1sen!2sin" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Google Maps Location - Lavelle Road, Bangalore"
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- Sub-Footer Copyright credits -->
+      <div class="sub-footer">
+        <p class="sub-footer-text">
+          &copy; 2026 The Velvet Grind. Prototype Concept Crafted by <strong>Vanshdeep Mishra</strong>. All Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+     PREMIUM INCEPTION MODAL DIALOG (SUCCESS RESERVATION POPUP)
+     ========================================================================== -->
+  <div class="modal-overlay" id="success-modal">
+    <div class="modal-card">
+      <div class="modal-icon">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+          <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+          <line x1="6" y1="2" x2="6" y2="4"/>
+          <line x1="10" y1="2" x2="10" y2="4"/>
+          <line x1="14" y1="2" x2="14" y2="4"/>
+        </svg>
+      </div>
+      <h3>Your seat is secured.</h3>
+      <p id="modal-response-message">
+        Thank you for connecting with us. We have registered your reservation coordinates and will send a confirmation code to your email shortly.
+      </p>
+      <button class="btn-modal-close" id="modal-close-btn">Return to Sanctuary</button>
+    </div>
+  </div>
+
+  <!-- Core external interaction script linking -->
+  <script src="script.js"></script>
+</body>
+</html>
